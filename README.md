@@ -23,8 +23,7 @@ The SQL creates profiles, project and event listings, unique join requests, save
 ## Display preferences
 
 - Typography scales automatically by role: large headings, readable body copy, and labels no smaller than 13px.
-- Choose Coastal ink, Sea glass, Rose clay, or Midnight blue color themes.
-- Choose Editorial, Clean, or Soft cards visual styles. Preferences are saved in this browser.
+- TeamFinder uses one Coastal Ink design with automatic heading and body-text sizing.
 
 ## Main features
 
@@ -32,10 +31,7 @@ The SQL creates profiles, project and event listings, unique join requests, save
 - Public member profiles with college, year, branch, skills, interests, availability, and portfolio
 - Search and filters across projects, hackathons, competitions, research, study groups, and other opportunities
 - A separate Projects and Teams directory, with each listing showing its team name
-- Event date, start and end times, time zone, location, meeting link, and registration link
-- Project stage, progress percentage, and next-step guidance
 - Sent and received request history, accept/decline statuses, and withdrawal
-- Project progress updates and next-step prompts for teammates
 - A minimal community feed for project notes, optional photos, and likes (not short videos)
 - Public profile viewing, team chat, and private file attachments up to 10 MB in connected accounts (2 MB in demo mode)
 - Opportunity posting, saves, and one join request per member per opportunity
