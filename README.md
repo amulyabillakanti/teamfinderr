@@ -11,7 +11,7 @@ TeamFinder is a static HTML/CSS/JavaScript app with a Supabase backend. The site
 5. In Authentication → URL Configuration, add your local preview URL and your deployed Render URL to the allowed redirect URLs. Set the production Site URL to the Render address after deployment.
 6. For easy local preview, serve this folder over HTTP (for example, VS Code Live Server); opening `index.html` as a `file://` URL can prevent auth redirects from working.
 
-The SQL creates profiles, project and event listings, unique join requests, saved opportunities, notifications, direct messages, and a private file bucket. Row-level security controls access to member records, requests, messages, and shared files. If you ran an earlier version of this SQL, rerun the full updated file so the new event, team, progress, withdrawal, and file-sharing fields are added.
+The SQL creates profiles, project and event listings, unique join requests, saved opportunities, notifications, direct messages, community updates and likes, and private chat files. Row-level security controls access to member records, requests, messages, and shared files. Community photos use a separate public image bucket, so only upload photos you are comfortable sharing. If you ran an earlier version of this SQL, rerun the full updated file to add the community feed tables and policies.
 
 ## Deploy to Render
 
@@ -23,7 +23,7 @@ The SQL creates profiles, project and event listings, unique join requests, save
 ## Display preferences
 
 - Readers can choose Medium or Large text across the site.
-- Choose Violet, Ocean blue, Rose coral, or Orchard color themes; display preferences are saved in this browser.
+- TeamFinder uses one Orchard palette: warm ivory, deep forest green, and soft terracotta accents.
 
 ## Main features
 
@@ -35,6 +35,7 @@ The SQL creates profiles, project and event listings, unique join requests, save
 - Project stage, progress percentage, and next-step guidance
 - Sent and received request history, accept/decline statuses, and withdrawal
 - Project progress updates and next-step prompts for teammates
+- A minimal community feed for project notes, optional photos, and likes (not short videos)
 - Public profile viewing, team chat, and private file attachments up to 10 MB in connected accounts (2 MB in demo mode)
 - Opportunity posting, saves, and one join request per member per opportunity
 - Owner notifications and participant chat linked to a join request
