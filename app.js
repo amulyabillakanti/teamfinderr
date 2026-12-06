@@ -107,8 +107,8 @@ projects=projects.map((p,index)=>({...p,teamName:p.teamName||({"campus-map":"Cam
 renderLanding();
 
 const displayPreferenceKey="teamfinder-display-preferences";
-function applyDisplayPreferences(){const saved=readJSON(displayPreferenceKey,{textSize:"medium",theme:"orchard"}),textSize=saved.textSize==="large"?"large":"medium";document.documentElement.dataset.textSize=textSize;document.documentElement.dataset.theme="orchard";$$('[data-display-setting="text-size"]').forEach(control=>control.value=textSize)}
-document.addEventListener("change",event=>{const control=event.target.closest("[data-display-setting]");if(!control)return;const saved=readJSON(displayPreferenceKey,{textSize:"medium",theme:"violet"});if(control.dataset.displaySetting==="text-size")saved.textSize=control.value;else saved.theme=control.value;saveJSON(displayPreferenceKey,saved);applyDisplayPreferences()});
+function applyDisplayPreferences(){const saved=readJSON(displayPreferenceKey,{theme:"coastal",style:"editorial"}),themes=["coastal","seaglass","roseclay","midnight"],styles=["editorial","clean","soft"],theme=themes.includes(saved.theme)?saved.theme:"coastal",style=styles.includes(saved.style)?saved.style:"editorial";document.documentElement.dataset.theme=theme;document.documentElement.dataset.style=style;$$('[data-display-setting="theme"]').forEach(control=>control.value=theme);$$('[data-display-setting="style"]').forEach(control=>control.value=style)}
+document.addEventListener("change",event=>{const control=event.target.closest("[data-display-setting]");if(!control)return;const saved=readJSON(displayPreferenceKey,{});saved[control.dataset.displaySetting]=control.value;saveJSON(displayPreferenceKey,saved);applyDisplayPreferences()});
 applyDisplayPreferences();
 
 const teamfinderQuotes=["Good teams begin with one good conversation.","You don’t need to know everything to build something meaningful.","Small steps become big projects when people share them.","Your next idea deserves a team.","Make room for curious minds and unfinished ideas.","The best project starts with showing up."];

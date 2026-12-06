@@ -22,8 +22,9 @@ The SQL creates profiles, project and event listings, unique join requests, save
 
 ## Display preferences
 
-- Readers can choose Medium or Large text across the site.
-- TeamFinder uses one Orchard palette: warm ivory, deep forest green, and soft terracotta accents.
+- Typography scales automatically by role: large headings, readable body copy, and labels no smaller than 13px.
+- Choose Coastal ink, Sea glass, Rose clay, or Midnight blue color themes.
+- Choose Editorial, Clean, or Soft cards visual styles. Preferences are saved in this browser.
 
 ## Main features
 
