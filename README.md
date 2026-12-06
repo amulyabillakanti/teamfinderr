@@ -23,7 +23,7 @@ The SQL creates profiles, project and event listings, unique join requests, save
 ## Display preferences
 
 - Typography scales automatically by role: large headings, readable body copy, and labels no smaller than 13px.
-- TeamFinder uses one Coastal Ink design with automatic heading and body-text sizing.
+- TeamFinder uses one cohesive pink-and-lavender design with a softly tinted student-collaboration background and automatic heading and body-text sizing.
 
 ## Main features
 

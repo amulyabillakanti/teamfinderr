@@ -103,7 +103,7 @@ window.setInterval(async()=>{if(!supabaseClient||!currentUser)return;try{await l
 projects=projects.map((p,index)=>({...p,teamName:p.teamName||({"campus-map":"Campus Compass Crew","climate-data":"Green Bytes","design-buddy":"Design Buddy Collective","food-share":"Plate Partners","study-sprint":"Focus Forge","accessibility":"A11y Allies"}[p.id]||p.author||`Team ${index+1}`)}));
 renderLanding();
 
-document.documentElement.dataset.theme="coastal";
+document.documentElement.dataset.theme="bloom";
 document.documentElement.dataset.style="editorial";
 
 const teamfinderQuotes=["Good teams begin with one good conversation.","You don’t need to know everything to build something meaningful.","Small steps become big projects when people share them.","Your next idea deserves a team.","Make room for curious minds and unfinished ideas.","The best project starts with showing up."];
